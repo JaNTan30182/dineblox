@@ -109,6 +109,10 @@ const FAQPage: React.FC = () => {
     {
       question: "Do you handle food allergies and dietary restrictions?",
       answer: "Yes, we display allergen information when available and allow you to set dietary restrictions in your preferences. However, always confirm with the restaurant about allergens and dietary accommodations."
+    },
+    {
+      question: "If a restaurant in the database has no dishes found, what is displayed?",
+      answer: "The most recent reviews from Google, TripAdvisor, and Yelp are displayed on the restaurant page."
     }
   ];
 
