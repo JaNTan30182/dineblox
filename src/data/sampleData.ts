@@ -51,7 +51,9 @@ export const sampleDishes: Dish[] = [
       "aioli"
     ],
     "imageUrls": [
-      "https://s3-media0.fl.yelpcdn.com/bphoto/K6OMIImmoEBc1_xJxXbUSg/o.jpg"
+      "https://s3-media0.fl.yelpcdn.com/bphoto/K6OMIImmoEBc1_xJxXbUSg/o.jpg",
+      "https://s3-media0.fl.yelpcdn.com/bphoto/J-o_aPL4Xy873kcyI48UhQ/o.jpg",
+      "https://s3-media0.fl.yelpcdn.com/bphoto/aR9ry50V3qdhuPru4n02ZQ/o.jpg"
     ],
     "rating": 3.7,
     "visualAppealScore": 8.6,
@@ -76,7 +78,10 @@ export const sampleDishes: Dish[] = [
       "seafood"
     ],
     "imageUrls": [
-      "https://s3-media0.fl.yelpcdn.com/bphoto/-KmwAERS1euMUdRMTjv7fw/o.jpg"
+      "https://s3-media0.fl.yelpcdn.com/bphoto/-KmwAERS1euMUdRMTjv7fw/o.jpg",
+      "https://s3-media0.fl.yelpcdn.com/bphoto/tYfhUjDakF0pwRX-loafaQ/o.jpg",
+      "https://s3-media0.fl.yelpcdn.com/bphoto/7G8lVgK_lldpl8qiC31MgQ/o.jpg",
+      
     ],
     "rating": 4.3,
     "visualAppealScore": 8.0,
@@ -102,7 +107,9 @@ export const sampleDishes: Dish[] = [
       "feta"
     ],
     "imageUrls": [
-      "https://s3-media0.fl.yelpcdn.com/bphoto/M4tE9Ya6yJmq9FyKvc8C4Q/o.jpg"
+      "https://s3-media0.fl.yelpcdn.com/bphoto/M4tE9Ya6yJmq9FyKvc8C4Q/o.jpg",
+      "https://s3-media0.fl.yelpcdn.com/bphoto/l57Vv9pQ8KjoatO8uBZNdw/o.jpg",
+      "https://s3-media0.fl.yelpcdn.com/bphoto/CHPp2du1BLOus9GgkSBHUw/o.jpg"
     ],
     "rating": 4.4,
     "visualAppealScore": 8.5,
