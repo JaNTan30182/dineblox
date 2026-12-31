@@ -17,7 +17,7 @@ export const sampleRestaurants: Restaurant[] = [
     "cuisine": "Italian",
     "location": "Denver, CO",
     "address": "2120 S Holly St, Denver, CO 80222",
-    "rating": 4.0,
+    "rating": 4.4,
     "priceLevel": 2,
     "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4nwBcSo7EKdIHhfdEQ_gKqG4zYcdYGppb61ywWBW2daWuRtFvpkXARrcShJja7WEsBlaHwCzqgRHIWQ7BAfGGqPxyNm1TSCbJtUY-n5hEe9MlTxRHyodOIAb9HJcM-nkMssrf72TAMPeXv=s680-w680-h510-rw"
   }
