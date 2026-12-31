@@ -29,7 +29,7 @@ const HomePage: React.FC = () => {
     if (activeTab === 'popular') {
       return b.rating - a.rating;
     } else if (activeTab === 'new') {
-      return Math.random() - 0.5; // Simulating "new" sorting
+      return int(b.id[1:]) - int(a.id[1:]);
     }
     return 0;
   });
