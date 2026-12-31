@@ -3,7 +3,7 @@
 
   1. Purpose
     - Fetches restaurant reviews from multiple sources (Yelp, TripAdvisor, Google)
-    - Uses real data from the application's mockData.ts file
+    - Uses real data from the application's files
     - Handles authentication and error responses
 
   2. Parameters
