@@ -22,19 +22,19 @@ export const mockDishes: Dish[] = [
     "price": 35.0,
     "category": "Entrees",
     "tags": [
-        "potato",
-        "steak",
-        "arugula"
+      "potato",
+      "steak",
+      "arugula"
     ],
     "imageUrls": [
-        "https://img.cdn4dd.com/cdn-cgi/image/fit=cover,width=600,height=400,format=auto,quality=80/https://doordash-static.s3.amazonaws.com/media/store/header/c172c8f1-ec01-478d-8d1b-dfc13bd96e03.png"
+      "https://img.cdn4dd.com/cdn-cgi/image/fit=cover,width=600,height=400,format=auto,quality=80/https://doordash-static.s3.amazonaws.com/media/store/header/c172c8f1-ec01-478d-8d1b-dfc13bd96e03.png"
     ],
     "rating": 4.5,
     "visualAppealScore": 9.0,
     "reviewScore": 9.0,
     "overallScore": 9.0,
     "allergens": [
-        "Sulfites"
+      "Sulfites"
     ],
     "secretScore": 0.0
   },
@@ -46,20 +46,20 @@ export const mockDishes: Dish[] = [
     "price": 18.00,
     "category": "Sandwiches",
     "tags": [
-        "burger",
-        "vegetables",
-        "aioli"
+      "burger",
+      "vegetables",
+      "aioli"
     ],
     "imageUrls": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/K6OMIImmoEBc1_xJxXbUSg/o.jpg"
+      "https://s3-media0.fl.yelpcdn.com/bphoto/K6OMIImmoEBc1_xJxXbUSg/o.jpg"
     ],
     "rating": 3.7,
     "visualAppealScore": 8.6,
     "reviewScore": 7.4,
     "overallScore": 8.0,
     "allergens": [
-        "Wheat",
-        "Herbs"
+      "Wheat",
+      "Herbs"
     ],
     "secretScore": 22.0
   },
@@ -71,21 +71,21 @@ export const mockDishes: Dish[] = [
     "price": 16.00,
     "category": "Starters",
     "tags": [
-        "soup",
-        "bacon",
-        "seafood"
+      "soup",
+      "bacon",
+      "seafood"
     ],
     "imageUrls": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/-KmwAERS1euMUdRMTjv7fw/o.jpg"
+      "https://s3-media0.fl.yelpcdn.com/bphoto/-KmwAERS1euMUdRMTjv7fw/o.jpg"
     ],
     "rating": 4.3,
     "visualAppealScore": 8.0,
     "reviewScore": 8.6,
     "overallScore": 8.3,
     "allergens": [
-        "Fish",
-        "Milk",
-        "Wheat"
+      "Fish",
+      "Milk",
+      "Wheat"
     ],
     "secretScore": 110.5
   },
@@ -97,22 +97,46 @@ export const mockDishes: Dish[] = [
     "price": 17.00,
     "category": "Salads",
     "tags": [
-        "salad",
-        "hummus",
-        "feta"
+      "salad",
+      "hummus",
+      "feta"
     ],
     "imageUrls": [
-        "https://s3-media0.fl.yelpcdn.com/bphoto/M4tE9Ya6yJmq9FyKvc8C4Q/o.jpg"
+      "https://s3-media0.fl.yelpcdn.com/bphoto/M4tE9Ya6yJmq9FyKvc8C4Q/o.jpg"
     ],
     "rating": 4.4,
     "visualAppealScore": 8.5,
     "reviewScore": 8.8,
     "overallScore": 8.65,
     "allergens": [
-        "Milk",
-        "Sulfites"
+      "Milk",
+      "Sulfites"
     ],
     "secretScore": 44.5
+  },
+  {
+    "id": "d371_5",
+    "restaurantId": "r371",
+    "name": "Fried Brussel Sprouts",
+    "description": "Smoked paprika, lemon, parmesan (gff)",
+    "price": 13.00,
+    "category": "Sides",
+    "tags": [
+      "parmesan",
+      "brussel sprouts",
+      "lemon"
+    ],
+    "imageUrls": [
+      "https://cdn.apartmenttherapy.info/image/upload/f_jpg,q_auto:eco,c_fill,g_auto,w_1500,ar_1:1/k%2FPhoto%2FRecipes%2F2022-01_Deep-Fried-Brussels-Sprouts%2F2022-01-05_ATK-0145_2981d2_landscape"
+    ],
+    "rating": 4.2,
+    "visualAppealScore": 7.6,
+    "reviewScore": 8.4,
+    "overallScore": 7.95,
+    "allergens": [
+      "Sulfites"
+    ],
+    "secretScore": 0.0
   }
 ];
 
