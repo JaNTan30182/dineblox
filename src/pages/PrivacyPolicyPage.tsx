@@ -105,7 +105,6 @@ const PrivacyPolicyPage: React.FC = () => {
                   <ul className="text-sm text-gray-700 space-y-1">
                     <li>• Send service-related notifications</li>
                     <li>• Respond to your inquiries and support requests</li>
-                    <li>• Send newsletters (with your consent)</li>
                     <li>• Provide updates about new features</li>
                   </ul>
                 </div>
