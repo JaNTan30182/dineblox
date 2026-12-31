@@ -4,7 +4,6 @@ import { ArrowLeft, Star, Heart, Share2, Tag, DollarSign } from 'lucide-react';
 import { useAppContext } from '../context/AppContext';
 import ReviewList from '../components/features/ReviewList';
 import AIExplanationCard from '../components/features/AIExplanationCard';
-import { mockAIExplanations } from '../data/mockData';
 import { realAIExplanations } from '../data/aiExps';
 
 const DishDetailsPage: React.FC = () => {

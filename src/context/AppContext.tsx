@@ -38,9 +38,9 @@ interface AppContextType {
 const AppContext = createContext<AppContextType | undefined>(undefined);
 
 export function AppProvider({ children }: { children: ReactNode }) {
-  const [restaurants, setRestaurants] = useState<Restaurant[]>(mockRestaurants);
-  const [dishes, setDishes] = useState<Dish[]>(mockDishes);
-  const [reviews, setReviews] = useState<Review[]>(mockReviews);
+  const [restaurants, setRestaurants] = useState<Restaurant[]>(sampleRestaurants);
+  const [dishes, setDishes] = useState<Dish[]>(sampleDishes);
+  const [reviews, setReviews] = useState<Review[]>(sampleReviews);
   const [searchTerm, setSearchTerm] = useState('');
   const [locationFilter, setLocationFilter] = useState('');
   const [selectedRestaurant, setSelectedRestaurant] = useState<Restaurant | null>(null);
