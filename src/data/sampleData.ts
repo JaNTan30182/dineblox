@@ -19,7 +19,7 @@ export const sampleDishes: Dish[] = [
     "restaurantId": "r371",
     "name": "Grilled Coulotte Steak",
     "description": "Potato purée, arugula, chimichurri (gf)",
-    "price": 35.0,
+    "price": 35.00,
     "category": "Entrees",
     "tags": [
       "potato",
