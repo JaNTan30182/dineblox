@@ -10,6 +10,16 @@ export const sampleRestaurants: Restaurant[] = [
     "rating": 4.1,
     "priceLevel": 3,
     "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5Yt_uSsMqwc3Yh9yN6Jk2-9JKSyPoINPtSOyTTcpXcxvMsZ3HNVi5FycbHTrwl2WCvxXJJBZgmZhOoTiXgH5EkzAHHU_WXD21PJQlxx0vy9s2HfY069Ds56uhF01cwol5jQSrMrUrlnlYV=s680-w680-h510-rw"
+  },
+  {
+    "id": "r372",
+    "name": "Pantaleone's",
+    "cuisine": "Italian",
+    "location": "Denver, CO",
+    "address": "2120 S Holly St, Denver, CO 80222",
+    "rating": 4.4,
+    "priceLevel": 2,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4nwBcSo7EKdIHhfdEQ_gKqG4zYcdYGppb61ywWBW2daWuRtFvpkXARrcShJja7WEsBlaHwCzqgRHIWQ7BAfGGqPxyNm1TSCbJtUY-n5hEe9MlTxRHyodOIAb9HJcM-nkMssrf72TAMPeXv=s680-w680-h510-rw"
   }
 ];
 
@@ -141,6 +151,85 @@ export const sampleDishes: Dish[] = [
     "reviewScore": 8.4,
     "overallScore": 8.0,
     "allergens": [
+      "Milk",
+      "Sulfites"
+    ],
+    "secretScore": 0.0
+  },
+  {
+    "id": "d372_1",
+    "restaurantId": "r372",
+    "name": "Greek Salad",
+    "description": "Romaine, feta, Kalamata olives, green peppers, red onions, tomatoes, cucumbers, pepperoncini, oregano and Greek vinaigrette dressing.",
+    "price": 17.00,
+    "category": "Salads",
+    "tags": [
+      "salad",
+      "vinaigrette",
+      "feta"
+    ],
+    "imageUrls": [
+      "https://s3-media0.fl.yelpcdn.com/bphoto/CsT4bUEVUqm_BZAIxToh1Q/o.jpg"
+    ],
+    "rating": 4.7,
+    "visualAppealScore": 8.1,
+    "reviewScore": 9.4,
+    "overallScore": 8.75,
+    "allergens": [
+      "Milk",
+      "Sulfites"
+    ],
+    "secretScore": 77.0
+  },
+  {
+    "id": "d372_2",
+    "restaurantId": "r372",
+    "name": "Carnivore",
+    "description": "House made pizza sauce, mozzarella, capicola ham, sausage, pepperoni.",
+    "price": 26.00,
+    "category": "Pizzas",
+    "tags": [
+      "pizza",
+      "meat",
+      "pepperoni"
+    ],
+    "imageUrls": [
+      "https://static.spotapps.co/spots/69/645e8d5dda4c599d93bd38452fa776/full",
+      "https://s3-media0.fl.yelpcdn.com/bphoto/gfagP4MAbzVsrNhpGphJAg/o.jpg",
+      "https://s3-media0.fl.yelpcdn.com/bphoto/7adSk_vRx_egkROu1K2nHA/o.jpg",
+      "https://s3-media0.fl.yelpcdn.com/bphoto/MJNMHJ8O6-4W3u2d9FyFhQ/o.jpg"
+    ],
+    "rating": 4.9,
+    "visualAppealScore": 8.4,
+    "reviewScore": 9.8,
+    "overallScore": 9.1,
+    "allergens": [
+      "Milk",
+      "Sulfites"
+    ],
+    "secretScore": 186.0
+  },
+  {
+    "id": "d372_3",
+    "restaurantId": "r372",
+    "name": "Baked Ziti",
+    "description": "House made marinara, topped with mozzarella • Add Ricotta Cheese +$3",
+    "price": 19.00,
+    "category": "Entrees",
+    "tags": [
+      "ziti",
+      "mozzarella",
+      "marinara"
+    ],
+    "imageUrls": [
+      "https://static.spotapps.co/spots/ff/2c0e0dfe4f4b4f9d1830adab517fd8/full"
+    ],
+    "rating": 4.6,
+    "visualAppealScore": 8.7,
+    "reviewScore": 9.2,
+    "overallScore": 8.95,
+    "allergens": [
+      "Wheat",
       "Milk",
       "Sulfites"
     ],
@@ -368,5 +457,235 @@ export const sampleReviews: Review[] = [
     "source": "TripAdvisor",
     "date": "2023-12",
     "helpful": 0
-  }
+  },
+  {
+    "id": "rev_372X1",
+    "dishId": "d372_1",
+    "author": "Caroline Joy",
+    "rating": 5,
+    "content": "I'm a big fan of Mr. Ramsey so I had to give this a try.\n\nNegatives: I ordered delivery and asked for silverware and didn't get it. The dough on the pizza was a little too chewy for my taste but my kids really liked it.\n\nPositives: The toppings on the pizza were delicious, the meatballs were tasty too\nI think the secret is in the sauce. I don't know if I would call it the best pizza in Denver, but my kids would, and I would say it is close. Very filling. The Greek salad though... that one is why I bumped this up from 4 to 5 stars. It has got to be a Golden Ramsey salad!!! Fresh ingredients! Delicious dressing! Seriously impressive for a salad. Balanced and not overpowering but so tasty. I can't believe the salad was delivery. I'd say it is the best Greek salad in Denver.\n\nAll in all-- WE WILL ORDER AGAIN! I want to try a Ceasar Salad... and a canoli. My boys want to try the Pepperoni pizza. This may be one of our new favorite pizza places. A little pricey, but man, that Greek Salad was worth it if you want something fresh.",
+    "source": "Google",
+    "date": "2021",
+    "helpful": 0
+  },
+  {
+    "id": "rev_372X2",
+    "dishId": "d372_1",
+    "author": "Logan Glendening",
+    "rating": 5,
+    "content": "Food was really good. Pizza was fantastic and the sausage was really tasty.\n\nGreek salad we ate was very good and the vinaigrette I could tell was homemade.\n\nWish they still had a dining room but still tasted fantastic",
+    "source": "Google",
+    "date": "2023",
+    "helpful": 3
+  },
+  {
+    "id": "rev_372X3",
+    "dishId": "d372_1",
+    "author": "Mom Laura",
+    "rating": 5,
+    "content": "Love the Greek salad and supreme pizza! Pete the owner is so super funny and has that good old New York personality! Very cool guy, great food, nice place.",
+    "source": "Google",
+    "date": "2020",
+    "helpful": 5
+  },
+  {
+    "id": "rev_372X4",
+    "dishId": "d372_1",
+    "author": "Brittany Calvert",
+    "rating": 5,
+    "content": "Awesome crust. Vegetarian? Order a basil pizza. Not-a-vegetarian? Order a pepperoni and mushroom pizza.\nThe Greek salad is, seriously, the best salad I’ve had from a pizza joint in my life. It’s fresh and packed with yummy surprises.\nEat local!",
+    "source": "Google",
+    "date": "2020",
+    "helpful": 6
+  },
+  {
+    "id": "rev_372X5",
+    "dishId": "d372_1",
+    "author": "Sven S",
+    "rating": 5,
+    "content": "I am a big Gordon Ramsey fan and as I just moved to Denver I wanted to try one of his Kitchen Nightmare restaurants as most of them have since closed down. Panteleon's is still there and so worth going! The crust is perfect and the wife loved the Greek salad. Going to the location was fun as I had seen it on the TV show but what really made it great was how nice Paulette was. She humored all of my Gordon Ramsey questions and was so friendly. I will forever be a fan and patron as the food was great and the Paulette was so awesome!",
+    "source": "TripAdvisor",
+    "date": "2018-02",
+    "helpful": 10
+  },
+  {
+    "id": "rev_372X6",
+    "dishId": "d372_1",
+    "author": "circle321",
+    "rating": 5,
+    "content": "We went for an early dinner at about 4:00. Pete, the owner, was our waiter. He was so fun to talk to. He spent a lot of time with us chatting. He also served us a delicious pizza and Greek salad. Good portions and good prices.",
+    "source": "TripAdvisor",
+    "date": "2018-07",
+    "helpful": 5
+  },
+  {
+    "id": "rev_372X7",
+    "dishId": "d372_1",
+    "author": "Reem J.",
+    "rating": 5,
+    "content": "Great restaurant. Love their pizzas and salads so much. The Greek salad is my fave!",
+    "source": "Yelp",
+    "date": "2022-05-01",
+    "helpful": 0
+  },
+  {
+    "id": "rev_372X8",
+    "dishId": "d372_1",
+    "author": "Chrys H.",
+    "rating": 3,
+    "content": "Overpriced pizza. We ordered this as takeout after seeing it on Gordon Ramsay's Kitchen nightmares. Sausage + mushroom pizza, pepperoni for kids and a large Greek salad. The ingredients are fresh - I will give them that but the pizza is soggy in the middle and the salad dressing is flavorless - it needs more vinegar as it is basically just oil and spices. Not worth the price in my opinion. Too many other great options in Denver.",
+    "source": "Yelp",
+    "date": "2021-04-08",
+    "helpful": 0
+  },
+  {
+    "id": "rev_372X9",
+    "dishId": "d372_1",
+    "author": "Patsy H.",
+    "rating": 5,
+    "content": "Wow, Pantaleone's was definitely great. The menu items were really good and the prices are really reasonable. I can't recommend Greek Salad more. I think every one will love this heavenly food. Workers ensured every thing was okay. Overall I'll recommend Pantaleone's to anyone which I have.",
+    "source": "Yelp",
+    "date": "2021-01-06",
+    "helpful": 0
+  },
+  {
+    "id": "rev_372X10",
+    "dishId": "d372_1",
+    "author": "William Y.",
+    "rating": 4,
+    "content": "The greek salad is huge. Can be shared with 3, maybe even 4 people. It was delicious. Had a small pepperoni pizza. As a true New Yorker, it was actually pretty good. The sauce is delicious. The pizza is on the floppy side so if you're a fan of crunchy pizza, then you might not enjoy it. But it's still pretty good. Solid place.",
+    "source": "Yelp",
+    "date": "2019-09-05",
+    "helpful": 0
+  },
+  {
+    "id": "rev_372X11",
+    "dishId": "d372_2",
+    "author": "Caroline Joy",
+    "rating": 5,
+    "content": "A review from me and my kids: We got pizza for the first time from here today. Overall, it was outstanding, quality traditional Italian pizza. My daughter said the crunch of the crust was phenomenal, my son said the meats on the Carnivore pizza \"met Italian expectations and were way better than Dominoes\" (he's 8). Overall, we were totally impressed and will definitely come back again to try other pies.\n\nP.s., we totally blew it because we forgot to try the cannolis. Next time!",
+    "source": "Google",
+    "date": "2026-06",
+    "helpful": 3
+  },
+  {
+    "id": "rev_372X12",
+    "dishId": "d372_2",
+    "author": "Darlene Zagar",
+    "rating": 5,
+    "content": "Ordered the Carnivore on New Year's Eve and it was awesome. The best homemade sauce and they give you extra on the side. The sausage was beyond good. This place has my business. If you haven't tried it yet what are you waiting for you will not be disappointed.",
+    "source": "Google",
+    "date": "2025-12-31",
+    "helpful": 5
+  },
+  {
+    "id": "rev_372X13",
+    "dishId": "d372_2",
+    "author": "Jon T",
+    "rating": 5,
+    "content": "We had seen this restaurant on Kitchen Nightmares in the past, so we decided to finally try it out and got a few pizzas for takeout. We were a bit disappointed to see that there was no longer a dine-in option when we placed our order online. However, it became pretty obvious why that was the case once I stepped inside. The restaurant has definitely changed its layout from when it aired on TV to be similar to many other pizza places where it's mostly just the kitchen and counter and a small seating area for people to wait for their pizzas.\n\nAs I walked in, the owner Pete was standing in the kitchen, and it was actually exciting to see him in person! He was super friendly as well! I was talking to my wife about the bakery next door, and he started talking about how they're a great place and was extremely supportive of them. He went over with us and introduced us to the owner of the bakery, chatted briefly, and then went back to his restaurant. Next time, I'll have to remember to grab a Napoleon for him\n\nBut back to the food, I really liked that he kept the pizzas near the oven so they would stay warm. The pizzas were a pretty good size even though they are called \"small\" on the menu. My wife got the Zesty Aloha and she ate half of it before we had even gotten home. My brother got the Roma and did the same thing. I was unfortunately driving, but I at least got a few bites in and loved it! I was able to eat my Carnivore pizza once I got home. The pizza sauce is great, the dough was perfectly cooked, and the toppings were plentiful and definitely quality! In fact, my wife told me I had to leave a review after seeing how big and how many toppings were on our pizzas",
+    "source": "Google",
+    "date": "2024",
+    "helpful": 54
+  },
+  {
+    "id": "rev_372X14",
+    "dishId": "d372_2",
+    "author": "Jon T",
+    "rating": 5,
+    "content": "My wife and I saw an episode of Pantaleone's on Kitchen Nightmares and thought we should try it as our first Quarantine Pizza during CO-VID. We were impressed!! One of the best new york style pizza's we have had in Denver. The pizza itself was cooked to perfection. Here is why we loved it!\n\nCrust: crispy, fresh, great flavor, and not overcooked\n\nSauce: fresh, great flavor and mixture of spices especially oregano I believe, right amount of sauce for the pizza.\n\nToppings: Had the Carnivore Pizza and they were all delicious, fresh, and we especially loved the sausage.\n\nOur only critique was some bites of the slices had more of a oregano punch then other bites. So a bit overpowering at times. Other than that fantastic pizza! We will be back for sure and excited to try more items on their menu. Loved meeting Pete! He is a great guy! Do yourself a favor and try the pizza at Pantaleone's you won't be disappointed!",
+    "source": "Google",
+    "date": "2020",
+    "helpful": 36
+  },
+  {
+    "id": "rev_372X15",
+    "dishId": "d372_2",
+    "author": "Juan Rivera",
+    "rating": 5,
+    "content": "My goodness the food was beyond expectations carnivore pizza had spectacular flavor, Pete was very friendly. I can't recommend Pantaleones enough will be back soon !!!!",
+    "source": "Google",
+    "date": "2024",
+    "helpful": 3
+  },
+  {
+    "id": "rev_372X16",
+    "dishId": "d372_2",
+    "author": "Stefanie Wagner",
+    "rating": 5,
+    "content": "We had the carnivore. It was delicious, and the owner is a riot!",
+    "source": "Google",
+    "date": "2023",
+    "helpful": 1
+  },
+  {
+    "id": "rev_372X17",
+    "dishId": "d372_2",
+    "author": "ZCT808",
+    "rating": 5,
+    "content": "Fairly recently I came across an old episode of Kitchen Nightmares with Gordon Ramsay, who visited this restaurant and gave it a makeover in 2013. So when visiting the city for business, knowing that the restaurant was still open, I decided to swing by after work.\n\nClearly, the restaurant has seen better days. You can still see decor from the makeover featured in the show. They have now pivoted to a delivery service, take out and supplying food delivery companies as opposed to a dine in experience.\n\nPete, the owner, was the only person working when I arrived. I didn’t mention I’d seen him on the show, but he was welcoming, warm, kind, funny, and a great character. Super friendly, great sense of humor. It was a real pleasure to meet him.\n\nThe pizza he cooked me was excellent. No kitchen nightmare here. I feel he really did take on board some of Chef Ramsay’s advice, and took his food to another level. I went with the Carnivore option, the dough was great, as was the sauce. There was a good balance of cheese and meat. A lot to like. Who knows if it is the best in Denver as they have long claimed, but it was certainly very nice, and I’m so glad I had the time to head over there.\n\nThe restaurant business is a tough one, and it is no secret that many restaurants that feature on Kitchen Nightmares don’t make it long term. I’m so glad this one is still around. I hope to return next time work brings me to Denver.",
+    "source": "TripAdvisor",
+    "date": "2024-12",
+    "helpful": 2
+  },
+  {
+    "id": "rev_372X18",
+    "dishId": "d372_2",
+    "author": "PeacePuppy",
+    "rating": 5,
+    "content": "We've loved Pantaleone's New York City styled pizzas for years. We have tried several other Denver pizza places over the years, but none of them can match the high quality & great types of Pantaleone's pizzas. (We're transplanted New Yorkers & know what really excellent pizza tastes like.)\n\nPantaleone's Feast or Carnivore pizza is perfect if we're very hungry. The Feast pizza has mozzarella, pepperoni, sausage, mushrooms, peppers, onions & black olives & the Carnivore pizza has sausage, pepperoni, mozzarella, capicola & tomato sauce.\n\nBut our very favorites are the Greek (spinach, mozzarella, feta, dill, oregano & olive oil) & Aegean (grape tomatoes, mozzarella,ricotta, feta, oregano & olive oil) pizzas. Pantaleone's wonderful & very hard working owner Pete continues to take great pride in making truly delicious pizzas. Note: Pantaleone's pizzas are available only for take out, but given our Covid related concerns, that's just fine with us.",
+    "source": "TripAdvisor",
+    "date": "2022-09",
+    "helpful": 6
+  },
+  {
+    "id": "rev_372X19",
+    "dishId": "d372_2",
+    "author": "Mark C.",
+    "rating": 5,
+    "content": "THE REAL DEAL! The dough is chewy delicious Heaven. If you have been to N.Y and had a Real \"Pie\", this is perfection! Italian sausage was super tasty! Carnivore pizza was hard to stop eating, so good!",
+    "source": "Yelp",
+    "date": "2020-11-17",
+    "helpful": 0
+  },
+  {
+    "id": "rev_372X20",
+    "dishId": "d372_2",
+    "author": "Michael S.",
+    "rating": 5,
+    "content": "My wife and I saw an episode of Pantaleone's on Kitchen Nightmares and thought we should try it as our first Quarantine Pizza during CO-VID. We were impressed!! One of the best new york style pizza's we have had in Denver. The pizza itself was cooked to perfection. Here is why we loved it! Crust: crispy, fresh, great flavor, and not overcooked Sauce: fresh, great flavor and mixture of spices especially oregano I believe, right amount of sauce for the pizza. Toppings: Had the Carnivore Pizza and they were all delicious, fresh, and we especially loved the sausage. Our only critique was some bites of the slices had more of a oregano punch then other bites. So a bit overpowering at times. Other than that fantastic pizza! We will be back for sure and excited to try more items on their menu. Loved meeting Pete! He is a great guy! Do yourself a favor and try the pizza at Pantaleone's you won't be disappointed!",
+    "source": "Yelp",
+    "date": "2020-04-04",
+    "helpful": 0
+  },
+  {
+    "id": "rev_372X21",
+    "dishId": "d372_2",
+    "author": "Mike G.",
+    "rating": 5,
+    "content": "Great pizza. Great service. Pete is a fun guy. Defiant ally best pizza in Denver!!! Had the carnivore pizza and the meatballs. So good will be back next tine in Denver. Great looking space",
+    "source": "Yelp",
+    "date": "2020-02-18",
+    "helpful": 0
+  },
+  {
+    "id": "rev_372X22",
+    "dishId": "d372_2",
+    "author": "Mai L.",
+    "rating": 4,
+    "content": "Denver's best pizza? They have a sign outside declaring that. My co-workers and I decided to go here for lunch. My boss was telling us how it was on one of Gordon Ramsey's show so i was skeptical what to expect. . Place was empty and he was able to accommodate 8 of us and a baby! The guy (I'm assuming the owner) was dry and bossy like a real New York Italian man. Too funny. We order two Caesar Salads. It comes as the head of lettuce with shave Parmesan on it. Delicious and classy. We ordered a cheese pizza and a carnivore pizza to split. The pizzas were smaller than expected for a large. BUTTttt the crust and the Cheese were delicious. If the crust was cooked just a bit longer - I would've loved it. For those who are okay with a softer foldable crust - it's fine.",
+    "source": "Yelp",
+    "date": "2019-12-15",
+    "helpful": 0
+  },
+  {
+    "id": "rev_372X23",
+    "dishId": "d372_2",
+    "author": "Emily C.",
+    "rating": 5,
+    "content": "Went in today! Got there absolutely no one is in the restaurant, and once we got our pizza and amazing service, quickly realized the lack of people was not indicative of how good of a restaurant this is. Owner cares about your experience and puts who he is in his food, you can see and taste the passion! Great restaurant, our new favorite pizza place! I got the Greek pizza and my boyfriend got the carnivore pizza both equally as happy",
+    "source": "Yelp",
+    "date": "2015-06-04",
+    "helpful": 0
+  },
 ];
