@@ -139,7 +139,7 @@ export const sampleDishes: Dish[] = [
     "rating": 4.2,
     "visualAppealScore": 7.6,
     "reviewScore": 8.4,
-    "overallScore": 7.95,
+    "overallScore": 8.0,
     "allergens": [
       "Milk",
       "Sulfites"
