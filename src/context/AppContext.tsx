@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useState, ReactNode } from 'react';
 import { Restaurant, Dish, Review } from '../types';
-import { mockRestaurants, mockDishes, mockReviews } from '../data/mockData';
+import { sampleRestaurants, sampleDishes, sampleReviews } from '../data/sampleData';
 import { AWSApiService } from '../lib/awsApi';
 
 interface AppContextType {
