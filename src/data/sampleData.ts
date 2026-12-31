@@ -169,8 +169,7 @@ export const sampleDishes: Dish[] = [
     "imageUrls": [
       "https://s3-media0.fl.yelpcdn.com/bphoto/-KmwAERS1euMUdRMTjv7fw/o.jpg",
       "https://s3-media0.fl.yelpcdn.com/bphoto/tYfhUjDakF0pwRX-loafaQ/o.jpg",
-      "https://s3-media0.fl.yelpcdn.com/bphoto/7G8lVgK_lldpl8qiC31MgQ/o.jpg",
-      
+      "https://s3-media0.fl.yelpcdn.com/bphoto/7G8lVgK_lldpl8qiC31MgQ/o.jpg"
     ],
     "rating": 4.3,
     "visualAppealScore": 8.0,
