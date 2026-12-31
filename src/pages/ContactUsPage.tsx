@@ -56,7 +56,7 @@ const ContactUsPage: React.FC = () => {
       title: 'Phone Support',
       description: 'Speak directly with our team',
       contact: '+1 (301) 123-4567',
-      action: 'tel:+15551234567'
+      action: 'tel:+13011234567'
     }
   ];
 
