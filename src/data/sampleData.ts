@@ -6,7 +6,7 @@ export const sampleRestaurants: Restaurant[] = [
     "name": "Zinnia",
     "cuisine": "American",
     "location": "Silver Spring, MD",
-    "address": "139 E Napa St, Sonoma, CA 95476",
+    "address": "9201 Colesville Rd, Silver Spring, MD 20910",
     "rating": 4.1,
     "priceLevel": 3,
     "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5Yt_uSsMqwc3Yh9yN6Jk2-9JKSyPoINPtSOyTTcpXcxvMsZ3HNVi5FycbHTrwl2WCvxXJJBZgmZhOoTiXgH5EkzAHHU_WXD21PJQlxx0vy9s2HfY069Ds56uhF01cwol5jQSrMrUrlnlYV=s680-w680-h510-rw"
