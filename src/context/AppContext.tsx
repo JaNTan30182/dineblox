@@ -24,7 +24,7 @@ interface AppContextType {
   getReviewsForRestaurant: (id: string) => Review[];
   getFilteredRestaurants: () => Restaurant[];
   getAvailableLocations: () => string[];
-  searchRestaurantWithAWS: (restaurantName: string, location: string) => Promise<void>;
+  searchRestaurantWithAWS: (restaurantName: string, location: string, autoProcess?: boolean) => Promise<void>;
   putNewRestaurant: (restaurantName: string, location: string) => Promise<void>;
   putNewRestaurantTwo: (restaurantName: string, location: string) => Promise<void>;
   putNewRestaurantOld: (restaurantName: string, location: string) => Promise<void>;
@@ -55,19 +55,19 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setSearchResult(null);
   };
 
-  const processSearchResult = () => {
-    if (!searchResult) return;
+  const applySearchResult = (result: any) => {
+    if (!result) return;
 
-    if (searchResult.error) {
+    if (result.error) {
       // Show error message
-      setSearchError(searchResult.error);
+      setSearchError(result.error);
       setSearchResult(null);
       return;
     }
 
     try {
       // Process successful result
-      const { restaurant: newRestaurant, dishes: newDishes, reviews: newReviews } = searchResult;
+      const { restaurant: newRestaurant, dishes: newDishes, reviews: newReviews } = result;
       
       console.log('Processing successful search result:', {
         restaurant: newRestaurant,
@@ -178,7 +178,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     return Array.from(new Set(locations)).sort();
   };
 
-  const searchRestaurantWithAWS = async (restaurantName: string, location: string) => {
+  const searchRestaurantWithAWS = async (restaurantName: string, location: string, autoProcess = false) => {
     setIsSearching(true);
     setSearchError(null);
 
@@ -213,7 +213,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
       // Validate that the restaurant has required properties
       if (!newRestaurant.id || !newRestaurant.name) {
         console.error('Invalid restaurant data:', newRestaurant);
-        setSearchResult({ error: 'Invalid restaurant data: Missing required fields (id or name)' });
+        const invalidResult = { error: 'Invalid restaurant data: Missing required fields (id or name)' };
+        if (autoProcess) {
+          applySearchResult(invalidResult);
+        } else {
+          setSearchResult(invalidResult);
+        }
         return;
       }
 
@@ -223,14 +228,18 @@ export function AppProvider({ children }: { children: ReactNode }) {
       }));
       const newReviews = response.reviews || [];
 
-      // Store the result for manual processing
-      setSearchResult({
+      const result = {
         restaurant: newRestaurant,
         dishes: newDishes,
         reviews: newReviews
-      });
-      
-      console.log('Search completed successfully, awaiting user confirmation');
+      };
+
+      if (autoProcess) {
+        applySearchResult(result);
+      } else {
+        // Store the result for manual processing
+        setSearchResult(result);
+      }
       
     } catch (error) {
       console.error('AWS restaurant search failed:', error);
@@ -246,12 +255,19 @@ export function AppProvider({ children }: { children: ReactNode }) {
         errorMessage += '\n\nThis is a backend server error. The issue is with the AWS Lambda function or API Gateway configuration, not the frontend application.';
       }
       
-      // Store the error for manual processing
-      setSearchResult({ error: errorMessage });
+      const failureResult = { error: errorMessage };
+      if (autoProcess) {
+        applySearchResult(failureResult);
+      } else {
+        // Store the error for manual processing
+        setSearchResult(failureResult);
+      }
     } finally {
       setIsSearching(false);
     }
   };
+
+  const processSearchResult = () => applySearchResult(searchResult);
 
   const putNewRestaurant = async (restaurantName: string, location: string) => {
     setIsSearching(true);

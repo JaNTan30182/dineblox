@@ -18,9 +18,7 @@ const HomePage: React.FC = () => {
     getAvailableLocations,
     searchRestaurantWithAWS,
     isSearching,
-    searchError,
-    searchResult,
-    processSearchResult
+    searchError
   } = useAppContext();
   const [activeTab, setActiveTab] = useState('popular');
   const navigate = useNavigate();
@@ -41,18 +39,18 @@ const HomePage: React.FC = () => {
       return; // Don't search if either field is empty
     }
 
-    await searchRestaurantWithAWS(searchTerm, locationFilter);
+    await searchRestaurantWithAWS(searchTerm, locationFilter, true);
   };
 
   const handleRestaurantSearchEnter = (restaurantName: string) => {
     if (locationFilter.trim()) {
-      searchRestaurantWithAWS(restaurantName, locationFilter);
+      searchRestaurantWithAWS(restaurantName, locationFilter, true);
     }
   };
 
   const handleLocationSearchEnter = (location: string) => {
     if (searchTerm.trim()) {
-      searchRestaurantWithAWS(searchTerm, location);
+      searchRestaurantWithAWS(searchTerm, location, true);
     }
   };
 
@@ -132,18 +130,6 @@ const HomePage: React.FC = () => {
               </div>
             )}
 
-            {/* Search Result Button */}
-            {searchResult && !isSearching && (
-              <div className="flex justify-center mb-4">
-                <button
-                  onClick={processSearchResult}
-                  className="px-6 py-3 bg-amber-500 text-white rounded-lg font-semibold hover:bg-amber-600 transition-colors shadow-lg"
-                >
-                  {searchResult.error ? 'Show Error Details' : 'Load Restaurant Data'}
-                </button>
-              </div>
-            )}
-
             {searchError && (
               <div className="flex items-center justify-center text-red-200 bg-red-900/30 backdrop-blur-sm rounded-lg py-3 px-4 mb-4">
                 <AlertCircle size={20} className="mr-2" />
@@ -152,7 +138,7 @@ const HomePage: React.FC = () => {
             )}
 
             {/* Search Instructions */}
-            {!searchResult && (
+            {!isSearching && !searchError && (
               <div className="text-sm text-gray-300 bg-black/20 backdrop-blur-sm rounded-lg py-2 px-4">
               <p>💡Type a restaurant, city, and state and AWS will search for it to add to the site</p>
               </div>
