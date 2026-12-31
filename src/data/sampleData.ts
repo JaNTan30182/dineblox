@@ -1,6 +1,6 @@
 import { Restaurant, Dish, Review, AIExplanation } from '../types';
 
-export const mockRestaurants: Restaurant[] = [
+export const sampleRestaurants: Restaurant[] = [
   {
     "id": "r371",
     "name": "Zinnia",
@@ -13,7 +13,7 @@ export const mockRestaurants: Restaurant[] = [
   }
 ];
 
-export const mockDishes: Dish[] = [
+export const sampleDishes: Dish[] = [
   {
     "id": "d371_1",
     "restaurantId": "r371",
@@ -140,7 +140,7 @@ export const mockDishes: Dish[] = [
   }
 ];
 
-export const mockReviews: Review[] = [
+export const sampleReviews: Review[] = [
   {
     "id": "rev_371X1",
     "dishId": "d371_0",
@@ -362,7 +362,3 @@ export const mockReviews: Review[] = [
     "helpful": 0
   }
 ];
-
-export const mockAIExplanations: Record<string, AIExplanation> = {
-  
-};
