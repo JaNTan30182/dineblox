@@ -31,28 +31,10 @@ const Footer: React.FC = () => {
               <li><a href="/termsofservice" className="text-gray-300 hover:text-white transition-colors">Terms of Service</a></li>
             </ul>
           </div>
-          
-          <div>
-            <h3 className="text-lg font-semibold mb-4">Newsletter</h3>
-            <p className="text-gray-300 mb-4">Subscribe to get updates on new features and restaurants.</p>
-            <form className="flex">
-              <input 
-                type="email" 
-                placeholder="Your email" 
-                className="bg-gray-800 text-white px-4 py-2 rounded-l focus:outline-none"
-              />
-              <button 
-                onClick={() => navigate(`/`)}
-                className="bg-amber-600 text-white px-4 py-2 rounded-r hover:bg-amber-700 transition-colors"
-              >
-                Subscribe
-              </button>
-            </form>
-          </div>
         </div>
         
         <div className="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
-          <p className="text-gray-300 text-sm">© 2025-2026 Dineblox. All rights reserved.</p>
+          <p className="text-gray-300 text-sm">© 2025-2027 Dineblox. All rights reserved.</p>
           <p className="text-gray-300 text-sm flex items-center mt-4 md:mt-0">
             Made with <Heart size={16} className="text-red-500 mx-1" /> for food lovers everywhere
           </p>
