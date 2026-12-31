@@ -5,7 +5,6 @@ import { useAppContext } from '../context/AppContext';
 import DishCard from '../components/features/DishCard';
 import ReviewList from '../components/features/ReviewList';
 import AIExplanationCard from '../components/features/AIExplanationCard';
-import { mockAIExplanations } from '../data/mockData';
 import { realAIExplanations } from '../data/aiExps';
 import BottomSheet from '../components/mobile/BottomSheet';
 
@@ -73,7 +72,6 @@ const RestaurantPage: React.FC = () => {
     newHighlights.push('Excellent food presentation');
       
     realAIExplanations[topDish.id] = {dishId: topDish.id, text: 'The ' + topDish.name + ' at ' + restaurant.name + ' is one of the best dishes available in the restaurant, boasting some reviews and ' + topDish.imageUrls.length + ' professional photo(s). With all the highlights specified, most, if not all of the reviews claim that the dish is stunning, and they would want to try it again.', highlights: newHighlights};
-
     topDishExplanation = realAIExplanations[topDish.id];
   }
 
