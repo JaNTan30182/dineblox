@@ -141,6 +141,7 @@ export const sampleDishes: Dish[] = [
     "reviewScore": 8.4,
     "overallScore": 7.95,
     "allergens": [
+      "Milk",
       "Sulfites"
     ],
     "secretScore": 0.0
