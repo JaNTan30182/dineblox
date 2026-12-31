@@ -20,9 +20,7 @@ const Header: React.FC = () => {
     getAvailableLocations,
     searchRestaurantWithAWS,
     isSearching,
-    searchError,
-    searchResult,
-    processSearchResult
+    searchError
   } = useAppContext();
   const location = useLocation();
   const navigate = useNavigate();
@@ -50,18 +48,18 @@ const Header: React.FC = () => {
       return; // Don't search if either field is empty
     }
 
-    await searchRestaurantWithAWS(searchTerm, locationFilter);
+    await searchRestaurantWithAWS(searchTerm, locationFilter, true);
   };
 
   const handleRestaurantSearchEnter = (restaurantName: string) => {
     if (locationFilter.trim()) {
-      searchRestaurantWithAWS(restaurantName, locationFilter);
+      searchRestaurantWithAWS(restaurantName, locationFilter, true);
     }
   };
 
   const handleLocationSearchEnter = (location: string) => {
     if (searchTerm.trim()) {
-      searchRestaurantWithAWS(searchTerm, location);
+      searchRestaurantWithAWS(searchTerm, location, true);
     }
   };
 
@@ -131,14 +129,6 @@ const Header: React.FC = () => {
                     <Loader2 size={18} className="animate-spin mr-1" />
                     <span className="text-sm">Searching...</span>
                   </div>
-                )}
-                {searchResult && !isSearching && (
-                  <button
-                    onClick={processSearchResult}
-                    className="px-3 py-1.5 bg-amber-500 text-white text-sm rounded-md hover:bg-amber-600 transition-colors"
-                  >
-                    {searchResult.error ? 'Show Error' : 'Load Data'}
-                  </button>
                 )}
               </div>
             )}
@@ -219,16 +209,6 @@ const Header: React.FC = () => {
                   <div className="flex items-center justify-center text-amber-600 py-2">
                     <Loader2 size={18} className="animate-spin mr-2" />
                     <span className="text-sm">Searching AWS...</span>
-                  </div>
-                )}
-                {searchResult && !isSearching && (
-                  <div className="flex justify-center py-2">
-                    <button
-                      onClick={processSearchResult}
-                      className="px-4 py-2 bg-amber-500 text-white text-sm rounded-md hover:bg-amber-600 transition-colors"
-                    >
-                      {searchResult.error ? 'Show Error Details' : 'Load Restaurant Data'}
-                    </button>
                   </div>
                 )}
               </div>
